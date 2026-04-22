@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: testclasses.LoginPageTestCase
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 42.072 s - in testclasses.LoginPageTestCase

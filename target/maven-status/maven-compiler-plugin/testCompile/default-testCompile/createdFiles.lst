@@ -1,0 +1,3 @@
+baseclass\BaseClass.class
+pageclasses\LoginPage.class
+testclasses\LoginPageTestCase.class

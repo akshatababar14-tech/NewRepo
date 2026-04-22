@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="1" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="testclasses.LoginPageTestCase">
+        <methods>
+          <include name="closeApplication"/>
+          <include name="testMethodname"/>
+          <include name="loginToHRMapplicationWithInvalidCredentials"/>
+          <include name="ObjectCreation"/>
+          <include name="loginToHRMapplicationWithvalidCredentials"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- testclasses.LoginPageTestCase -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->
